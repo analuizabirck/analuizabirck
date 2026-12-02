@@ -2,15 +2,12 @@
 
 <p align="center">
 Estudante de desenvolvimento de software<br>
-Web · Mobile · Dados · Jogos · OPS · UI/UX
+Web · Mobile · Banco de Dados
 </p>
 
 <br>
 
 <div align="center">
-
-![Seguidores](https://img.shields.io/github/followers/analuizabirck?label=SEGUIDORES&color=fe428e&labelColor=555555&style=for-the-badge)
-![Visitas](https://komarev.com/ghpvc/?username=analuizabirck&label=VISITAS&color=fe428e&labelColor=555555&style=for-the-badge)
 
 <br>
 
