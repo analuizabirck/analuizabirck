@@ -10,10 +10,6 @@ Web · Mobile · Banco de Dados
 <div align="center">
 
 <br>
-
-<img src="./assets/stats.svg" alt="Estatísticas do GitHub" />
-<img src="./assets/top-languages.svg" alt="Linguagens mais utilizadas" />
-
 </div>
 
 <br>
